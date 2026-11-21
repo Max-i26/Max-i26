@@ -14,7 +14,7 @@
 I am a **Data Science Undergraduate** at the **Sabaragamuwa University of Sri Lanka (SUSL)**. Based in Vavuniya, Sri Lanka, I specialize in data analysis, machine learning, and full-stack software development. I am passionate about constructing intelligent pipelines, building hardware-accelerated computer vision applications, and exploring AI-driven solutions.
 
 - 🎓 **Education:** Sabaragamuwa University of Sri Lanka (B.Sc. Hons in Data Science)
-- 🚀 **Role:** Team Leader of **Predictra** (CIPHER 2.0 Case Analysis Competition)
+- 🚀 **Role:** Team Leader of **Syndicate** 
 - 💡 **Interests:** Machine Learning (ML), Deep Learning, Computer Vision, AI-assisted development, and data architecture
 
 ---
