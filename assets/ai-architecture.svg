@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="50%" stop-color="#0b1324"/>
+      <stop offset="100%" stop-color="#050a14"/>
+    </linearGradient>
+    <linearGradient id="cardFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111c33" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09101f" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes dashMove {
+      to { stroke-dashoffset: -24; }
+    }
+    .flow-line {
+      stroke-dasharray: 6 6;
+      animation: dashMove 1.8s linear infinite;
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="208" rx="16" fill="url(#archBg)" stroke="#e0e7ff" stroke-opacity="0.14"/>
+
+  <text x="28" y="32" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#93c5fd" letter-spacing="2">
+    SYSTEMS ARCHITECTURE PHILOSOPHY  ·  END-TO-END ENGINEERING FLOW
+  </text>
+
+  <!-- Connectors -->
+  <line class="flow-line" x1="214" y1="114" x2="240" y2="114" stroke="url(#flowGrad)" stroke-width="2"/>
+  <line class="flow-line" x1="432" y1="114" x2="458" y2="114" stroke="url(#flowGrad)" stroke-width="2"/>
+  <line class="flow-line" x1="650" y1="114" x2="676" y2="114" stroke="url(#flowGrad)" stroke-width="2"/>
+
+  <!-- Card 1 -->
+  <rect x="24" y="52" width="190" height="132" rx="12" fill="url(#cardFill)" stroke="#38bdf8" stroke-opacity="0.3"/>
+  <text x="38" y="76" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#38bdf8" letter-spacing="1.2">01 · LAKEHOUSE &amp; INGEST</text>
+  <text x="38" y="99" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Source Authority</text>
+  <text x="38" y="121" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94a3b8">Medallion Bronze–Gold</text>
+  <text x="38" y="138" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94a3b8">Layout PDF &amp; AWS S3</text>
+  <rect x="38" y="152" width="160" height="20" rx="6" fill="#38bdf8" fill-opacity="0.1"/>
+  <text x="46" y="166" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#7dd3fc">PySpark · PyMuPDF · SQLite</text>
+
+  <!-- Card 2 -->
+  <rect x="242" y="52" width="190" height="132" rx="12" fill="url(#cardFill)" stroke="#818cf8" stroke-opacity="0.32"/>
+  <text x="256" y="76" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#a5b4fc" letter-spacing="1.2">02 · RETRIEVAL &amp; DATA</text>
+  <text x="256" y="99" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Hybrid Context</text>
+  <text x="256" y="121" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94a3b8">Vector + BM25 RRF Fusion</text>
+  <text x="256" y="138" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94a3b8">SMOTE &amp; Feature Audits</text>
+  <rect x="256" y="152" width="160" height="20" rx="6" fill="#818cf8" fill-opacity="0.12"/>
+  <text x="264" y="166" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#c7d2fe">FAISS · FTS5 · BGE · Glue</text>
+
+  <!-- Card 3 -->
+  <rect x="460" y="52" width="190" height="132" rx="12" fill="url(#cardFill)" stroke="#93c5fd" stroke-opacity="0.32"/>
+  <text x="474" y="76" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#93c5fd" letter-spacing="1.2">03 · AGENTS &amp; MODELS</text>
+  <text x="474" y="99" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Intelligent Core</text>
+  <text x="474" y="121" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94a3b8">LangGraph &amp; Bounded FSM</text>
+  <text x="474" y="138" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94a3b8">BERT, XGBoost &amp; Vision</text>
+  <rect x="474" y="152" width="160" height="20" rx="6" fill="#93c5fd" fill-opacity="0.1"/>
+  <text x="482" y="166" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#bfdbfe">PyTorch · Claude · OpenCV</text>
+
+  <!-- Card 4 -->
+  <rect x="678" y="52" width="198" height="132" rx="12" fill="url(#cardFill)" stroke="#34d399" stroke-opacity="0.3"/>
+  <text x="692" y="76" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#34d399" letter-spacing="1.2">04 · VERIFY &amp; SERVE</text>
+  <text x="692" y="99" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Grounded Output</text>
+  <text x="692" y="121" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94a3b8">Verbatim Citation Gates</text>
+  <text x="692" y="138" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94a3b8">471+ Tests &amp; FastAPI UI</text>
+  <rect x="692" y="152" width="170" height="20" rx="6" fill="#34d399" fill-opacity="0.1"/>
+  <text x="700" y="166" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#a7f3d0">Pytest · Athena · FastAPI</text>
+</svg>

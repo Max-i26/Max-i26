@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" fill="none">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1324" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0b1324" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0 45 Q 225 10 450 42 T 900 38 L 900 90 L 0 90 Z" fill="url(#waveGrad1)"/>
+  <path d="M0 45 Q 225 10 450 42 T 900 38" stroke="url(#waveStroke)" stroke-width="1.5" fill="none"/>
+  <path d="M0 60 Q 250 30 500 58 T 900 54" stroke="url(#waveStroke)" stroke-opacity="0.45" stroke-width="1" fill="none"/>
+
+  <text x="450" y="72" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#94a3b8" letter-spacing="1.5">
+    HAROL MAXILAN  ·  ENGINEERED WITH CALM PRECISION  ·  MAX-I26.GITHUB.IO/PORTFOLIO
+  </text>
+</svg>

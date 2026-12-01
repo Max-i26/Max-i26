@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#04080f"/>
+      <stop offset="50%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#04080f"/>
+    </linearGradient>
+    <radialGradient id="aura1" cx="0.22" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura2" cx="0.82" cy="0.65" r="0.5">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="450" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#a5b4fc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); opacity: 0.65; }
+      50% { transform: translateY(-5px); opacity: 1; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .node-a { animation: floatSlow 6s ease-in-out infinite; }
+    .node-b { animation: floatSlow 7.5s ease-in-out 1.2s infinite; }
+    .status-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Main Card Base -->
+  <rect x="1" y="1" width="898" height="228" rx="18" fill="url(#bgGrad)" stroke="#e0e7ff" stroke-opacity="0.15" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="228" rx="18" fill="url(#aura1)"/>
+  <rect x="1" y="1" width="898" height="228" rx="18" fill="url(#aura2)"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#e0e7ff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="58" x2="900" y2="58"/>
+    <line x1="0" y1="115" x2="900" y2="115"/>
+    <line x1="0" y1="172" x2="900" y2="172"/>
+    <line x1="180" y1="0" x2="180" y2="230"/>
+    <line x1="360" y1="0" x2="360" y2="230"/>
+    <line x1="540" y1="0" x2="540" y2="230"/>
+    <line x1="720" y1="0" x2="720" y2="230"/>
+  </g>
+
+  <!-- Top Shimmer Line -->
+  <rect x="150" y="1" width="600" height="2" fill="url(#lineGrad)"/>
+
+  <!-- Right Minimalist Neural Constellation -->
+  <g class="node-a">
+    <line x1="650" y1="70" x2="730" y2="50" stroke="#93c5fd" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="730" y1="50" x2="820" y2="92" stroke="#a5b4fc" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="650" y1="70" x2="705" y2="135" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2"/>
+    <line x1="705" y1="135" x2="820" y2="92" stroke="#93c5fd" stroke-opacity="0.25" stroke-width="1.2"/>
+    <line x1="705" y1="135" x2="775" y2="178" stroke="#a5b4fc" stroke-opacity="0.24" stroke-width="1.2"/>
+    <line x1="820" y1="92" x2="775" y2="178" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2"/>
+
+    <circle cx="650" cy="70" r="4" fill="#38bdf8"/>
+    <circle cx="650" cy="70" r="10" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1"/>
+    <circle cx="730" cy="50" r="3.5" fill="#e0e7ff"/>
+    <circle cx="820" cy="92" r="4.5" fill="#a5b4fc"/>
+    <circle cx="820" cy="92" r="11" stroke="#a5b4fc" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+
+  <g class="node-b">
+    <circle cx="705" cy="135" r="3.5" fill="#7dd3fc"/>
+    <circle cx="775" cy="178" r="3.5" fill="#e0e7ff"/>
+    <circle cx="628" cy="152" r="2.5" fill="#93c5fd" fill-opacity="0.7"/>
+    <line x1="628" y1="152" x2="705" y2="135" stroke="#93c5fd" stroke-opacity="0.18" stroke-width="1"/>
+  </g>
+
+  <!-- University Tag -->
+  <rect x="44" y="34" width="388" height="26" rx="13" fill="#e0e7ff" fill-opacity="0.06" stroke="#e0e7ff" stroke-opacity="0.16"/>
+  <text x="60" y="51" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" fill="#93c5fd" letter-spacing="1.4">
+    B.SC. (HONS) DATA SCIENCE  ·  SUSL '28
+  </text>
+
+  <!-- Main Name -->
+  <text x="44" y="108" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="44" font-weight="700" fill="url(#titleGrad)" letter-spacing="-0.8">
+    Harol Maxilan
+  </text>
+
+  <!-- Handle / Alias -->
+  <text x="352" y="106" font-family="'JetBrains Mono', Consolas, monospace" font-size="14" fill="#7dd3fc" fill-opacity="0.85">
+    @Max-i26  ·  Maxi
+  </text>
+
+  <!-- Subtitle -->
+  <text x="44" y="142" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" fill="#cbd5e1" letter-spacing="0.2">
+    AI/ML Engineer  ·  Data Engineering  ·  Evidence-Grounded Agentic Systems
+  </text>
+
+  <!-- Bottom Calm Status Pill -->
+  <rect x="44" y="168" width="376" height="30" rx="15" fill="#10b981" fill-opacity="0.08" stroke="#34d399" stroke-opacity="0.32"/>
+  <circle class="status-dot" cx="62" cy="183" r="4" fill="#34d399"/>
+  <text x="76" y="187" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#a7f3d0">
+    Open to AI/ML &amp; Data Engineering Internships
+  </text>
+</svg>
